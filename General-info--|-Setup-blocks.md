@@ -28,7 +28,7 @@ then price slots will be green for you othewise brown.
 
 </details>
 
-# Set slots content# 
+# Set onchest trade block | slots content
 Only owner of the trade block can set content of it's slot. To set content of the slot you need to have item/block you want to "clone" into
 the slote with left click on the slot. If you click with right mouse button on the slot it will divide it's stacksize by 2.
 If you click on slot with left mouse button it will empty it. 
@@ -43,6 +43,8 @@ To set onchest trade block you just need chest and onchest trade block. Place tr
 trade block on the left side of the trunk.
 When you set content of the slots and placed goods in the chest under trade block you should see stocks numbers insted of zeroes on the right
 of slots(as it's shown under owner/customer spoilers screenshots)
+The chest under onchest block is not protected by in any way by mod. You need to reinforce and lock it or place it in a claim. Other players can open 
+trade block GUI and buy even if use flag is not on for everyone in claim.
 
 # Click to buy
 With right click on Goods slots content you'll buy it. Trade block will search your inventory for price items/blocks and take it from you
