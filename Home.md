@@ -28,6 +28,7 @@ then price slots will be green for you othewise brown.
 
 </details>
 
+# Set slots content# 
 Only owner of the trade block can set content of it's slot. To set content of the slot you need to have item/block you want to "clone" into
 the slote with left click on the slot. If you click with right mouse button on the slot it will divide it's stacksize by 2.
 If you click on slot with left mouse button it will empty it. 
@@ -43,12 +44,38 @@ trade block on the left side of the trunk.
 When you set content of the slots and placed goods in the chest under trade block you should see stocks numbers insted of zeroes on the right
 of slots(as it's shown under owner/customer spoilers screenshots)
 
+# Click to buy
 With right click on Goods slots content you'll buy it. Trade block will search your inventory for price items/blocks and take it from you
 and give you bought item to you. If you hold item in mouse slot, which is the same as in goods slot you clicked on, bought item will be first
-placed in mouse slot if itemstack is not full, otherwise it will be placed in other slot of you inventory. If mouse slot contain some different item/block then no trade will be made.
+placed in mouse slot if itemstack is not full, otherwise it will be placed in other slot of you inventory. If the mouse slot contains some different item/block then no trade will be made.
+No wait time, no confirmation after right click on the goods slots. After the trade price item/block will be placed in the chest.
 
+# Stall
+Unlike onchest block stall has more slots for trades and can offer 2 slots for price(onchest has 1 for price and 1 for goods).
+The way of setting content of slots is the same as for onchest block.
 
+# Setup stall and warehouse
+You need to craft warehouse, stall, warehouse book.
 
+<details> 
+<summary>Sign warehouse book in warehouse using button in it's GUI </summary>
 
+<img src="https://github.com/kenigvovan/CANMarket/assets/37613808/17899109-eeaf-42b0-ae1d-8903f48972ae.png"  width="600" height="300">
+
+</details>
+
+Near placed warehouse you can set chest which will be used to contain goods/payments. By default warehouse will search in 3 block radius around it
+(change SEARCH_CONTAINER_RADIUS if you make it different).
+Now you can place the stall in some radius from warehouse, by default it is 10 (SEARCH_WAREHOUE_DISTANCE to change).
+After that unlike onchest block which will set it's owner the player, who placed it, in stall you need to place warehouse in left bottom slot to become
+it's owner.
+
+<details> 
+<summary>Set owner of the stall</summary>
+
+<img src="https://github.com/kenigvovan/CANMarket/assets/37613808/e05cb68d-f697-45fc-b4db-e748e67f2a29.png"  width="600" height="300">
+<img src="https://github.com/kenigvovan/CANMarket/assets/37613808/7b4e03d1-c5a3-45f9-b083-fa58d0d4885c.png"  width="600" height="300">
+
+</details>
 
 
