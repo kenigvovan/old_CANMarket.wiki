@@ -78,4 +78,20 @@ it's owner.
 
 </details>
 
+# Config values
+PERISH_DIVIDER   - change a bottom border for perish items, 2 - only >= 50% of max duration time will be used by trade block in trades, 4 - >=25% ...
+MESHES_RENDER_DISTANCE - by default is 15, on which distance models on onchest trade blocks will be rendered
+SEARCH_CONTAINER_RADIUS - default is 3, radius in which warehouse will search for containers
+SEARCH_WAREHOUE_DISTANCE - default is 10, radius in which stalll can work with warehouse it is sign with
+IGNORED_STACK_ATTRIBTES_LIST - ignored attributes won't be checked on items
+
+# Admin commands(Require Privilege.controlserver to use)
+Look at trade block and use commands below
+
+canmarket 
+     + cn PlayerName - to change owner of the trade block, can be used name of non-existent
+     + si on/off     - to set infinite stocks on/off. If "on" goods won't be taken from chest and be just spawn(for admin shop)
+     + sp on/off     - if "off" payment taken from player won't be stored in chest(for admin shop not to fill chests)
+     + as on/off     - won't let anyone to change slots content and set owner name to selected in lang file under "gui-adminshop-name",
+                       primaly added for admins who also play on their server, but canmarket cn Admin will make the same
 
