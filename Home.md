@@ -43,6 +43,10 @@ trade block on the left side of the trunk.
 When you set content of the slots and placed goods in the chest under trade block you should see stocks numbers insted of zeroes on the right
 of slots(as it's shown under owner/customer spoilers screenshots)
 
+With right click on Goods slots content you'll buy it. Trade block will search your inventory for price items/blocks and take it from you
+and give you bought item to you. If you hold item in mouse slot, which is the same as in goods slot you clicked on, bought item will be first
+placed in mouse slot if itemstack is not full, otherwise it will be placed in other slot of you inventory. If mouse slot contain some different item/block then no trade will be made.
+
 
 
 
