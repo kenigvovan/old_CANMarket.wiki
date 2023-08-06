@@ -89,9 +89,9 @@ IGNORED_STACK_ATTRIBTES_LIST - ignored attributes won't be checked on items<br>
 Look at trade block and use commands below
 
 canmarket 
-     + cn PlayerName - to change owner of the trade block, can be used name of non-existent
-     + si on/off     - to set infinite stocks on/off. If "on" goods won't be taken from chest and be just spawn(for admin shop)
-     + sp on/off     - if "off" payment taken from player won't be stored in chest(for admin shop not to fill chests)
-     + as on/off     - won't let anyone to change slots content and set owner name to selected in lang file under "gui-adminshop-name",
-                       primaly added for admins who also play on their server, but canmarket cn Admin will make the same
+     + cn PlayerName - to change owner of the trade block, can be used name of non-existent<br>
+     + si on/off     - to set infinite stocks on/off. If "on" goods won't be taken from chest and be just spawn(for admin shop)<br>
+     + sp on/off     - if "off" payment taken from player won't be stored in chest(for admin shop not to fill chests)<br>
+     + as on/off     - won't let anyone to change slots content and set owner name to selected in lang file under "gui-adminshop-name",<br>
+                       primaly added for admins who also play on their server, but canmarket cn Admin will make the same<br>
 
