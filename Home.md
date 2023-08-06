@@ -26,7 +26,18 @@ then price slots will be green for you othewise brown.
 
 <img src="https://github.com/kenigvovan/CANMarket/assets/37613808/84f02a10-be2a-459e-85ef-de09393df700.png"  width="600" height="300">
 
-</details> 
+</details>
+
+Only owner of the trade block can set content of it's slot. To set content of the slot you need to have item/block you want to "clone" into
+the slote with left click on the slot. If you click with right mouse button on the slot it will divide it's stacksize by 2.
+If you click on slot with left mouse button it will empty it. 
+
+Items/blocks in prices/goods slots are only "clones" and cannot be taken from it as normal once.
+This slots also can contain food, which shouldn't rot, but because of the temperature around Fresh time can vary.
+By default trade block should accept food with fresh time which is more than half of the maximum fresh time. You can change
+PERISH_DIVIDER if you want to customize it, by default it has value 2. With value 4 it will accept with 25% of maximum fresh time or more.
+
+
 
 
 
