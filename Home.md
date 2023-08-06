@@ -36,6 +36,12 @@ Items/blocks in prices/goods slots are only "clones" and cannot be taken from it
 This slots also can contain food, which shouldn't rot, but because of the temperature around Fresh time can vary.
 By default trade block should accept food with fresh time which is more than half of the maximum fresh time. You can change
 PERISH_DIVIDER if you want to customize it, by default it has value 2. With value 4 it will accept with 25% of maximum fresh time or more.
+Food which is stored in chest under the onchest trade block is not affected and will spoil in normal rate.
+
+To set onchest trade block you just need chest and onchest trade block. Place trade block on the chest and it should work. If you use trunk then place
+trade block on the left side of the trunk.
+When you set content of the slots and placed goods in the chest under trade block you should see stocks numbers insted of zeroes on the right
+of slots(as it's shown under owner/customer spoilers screenshots)
 
 
 
