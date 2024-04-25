@@ -97,3 +97,14 @@ canmarket
      + as on/off     - won't let anyone to change slots content and set owner name to selected in lang file under "gui-adminshop-name",<br>
                        primaly added for admins who also play on their server, but canmarket cn Admin will make the same<br>
 
+
+
+
+
+
+Need to be done:
+
+* limits for buy/sell for every set trade
+* select price item by id/code input
+* timer after which trade block is closed
+
